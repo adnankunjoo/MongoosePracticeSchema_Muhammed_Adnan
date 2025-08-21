@@ -21,13 +21,13 @@ You're helping build the backend of a product review platform. In this assignmen
 
 - `name`
 
-  - Type: Muhammed Adnan K
+  - Type: String
   - Required: true
   - Purpose: Product’s display name
 
 - `category`
 
-  - Type: fashion
+  - Type: String
   - Required: true
   - Enum: \['electronics', 'fashion', 'home', 'books']
   - Purpose: Product classification
